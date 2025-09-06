@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noya Accessories - Elegant Accessories for Every Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .hero-bg { background: linear-gradient(to right, #f3f4f6, #e5e7eb); }
+        .product-card:hover { transform: scale(1.05); transition: transform 0.3s ease; }
+        .slide { display: none; }
+        .slide.show { display: block; }
+        .cart-counter { background: red; color: white; border-radius: 50%; padding: 0 5px; font-size: 12px; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="text-2xl font-bold text-gray-800">Noya Accessories</div>
+                <ul class="flex space-x-6">
+                    <li><a href="#home" class="text-gray-600 hover:text-blue-500 transition">Home</a></li>
+                    <li><a href="#products" class="text-gray-600 hover:text-blue-500 transition">Products</a></li>
+                    <li><a href="#about" class="text-gray-600 hover:text-blue-500 transition">About</a></li>
+                    <li><a href="#contact" class="text-gray-600 hover:text-blue-500 transition">Contact</a></li>
+                    <li class="relative">
+                        <button id="cart-btn" class="text-gray-600 hover:text-blue-500 transition">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span id="cart-count" class="cart-counter absolute -top-2 -right-2 hidden">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-bold text-gray-800 mb-4">Discover Timeless Elegance at Noya</h1>
+            <p class="text-lg text-gray-600 mb-8">Premium accessories crafted for the discerning individual. From minimalist jewelry to sophisticated bags.</p>
+            <button class="bg-blue-500 text-white px-6 py-3 rounded-full hover:bg-blue-600 transition">Explore Collection</button>
+            <div class="mt-8">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/52851cf8-0938-4e2f-8650-d7eea94ce6c2.png" alt="Luxurious accessory display in a chic boutique with shimmering jewelry on plush shelves, soft ambient lighting, and elegant mannequins showcasing handbags and watches against a minimalist white backdrop" class="w-full h-64 object-cover rounded-lg shadow-lg" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-800 text-center mb-10">Our Favorite Accessories</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="product-card bg-gray-100 p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6d954f46-2184-4886-a913-0f54f33c9031.png" alt="Delicate silver ring with intricate engraving, displayed on a polished wood stand with scattered gems nearby and warm golden hour lighting" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-xl font-semibold mb-2">Elegant Silver Ring</h3>
+                    <p class="text-gray-600 mb-4">$45.00</p>
+                    <button class="add-to-cart bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Add to Cart</button>
+                </div>
+                <div class="product-card bg-gray-100 p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ffbbfaf0-411b-4e7b-92b2-09b7c5eca28d.png" alt="Leather crossbody bag in deep burgundy with gold hardware, angled view on a marble countertop with subtle shadows and minimalist composition" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-xl font-semibold mb-2">Burgundy Crossbody Bag</h3>
+                    <p class="text-gray-600 mb-4">$120.00</p>
+                    <button class="add-to-cart bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Add to Cart</button>
+                </div>
+                <div class="product-card bg-gray-100 p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b75f85d3-8d44-44fe-8a9c-4bcfe1bfc2b7.png" alt="Classic wristwatch with black leather strap and stainless steel case, placed on a velvet pillow with reflections showing high-end craftsmanship" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-xl font-semibold mb-2">Luxury Wristwatch</h3>
+                    <p class="text-gray-600 mb-4">$250.00</p>
+                    <button class="add-to-cart bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Add to Cart</button>
+                </div>
+                <div class="product-card bg-gray-100 p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ceab61d2-9a4a-4c26-a337-ec765b573c72.png" alt="Gold-plated pendant necklace on a thin chain, hanging against a blurred cityscape background with soft bokeh lights suggesting evening glamour" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-xl font-semibold mb-2">Gold Pendant Necklace</h3>
+                    <p class="text-gray-600 mb-4">$60.00</p>
+                    <button class="add-to-cart bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Add to Cart</button>
+                </div>
+                <div class="product-card bg-gray-100 p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e63bcb2d-9a77-4d88-ba8a-7bf4833f1adf.png" alt="Silk scarf with abstract floral patterns in pastel colors, draped over a mannequin neck with natural light filtering through a window creating elegant folds" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-xl font-semibold mb-2">Floral Silk Scarf</h3>
+                    <p class="text-gray-600 mb-4">$35.00</p>
+                    <button class="add-to-cart bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Add to Cart</button>
+                </div>
+                <div class="product-card bg-gray-100 p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/912b010b-f008-49c0-836c-c30b5c9c3537.png" alt="Designer sunglasses with oversized frames in matte black, styled on a fashion model with tousled hair and urban rooftop backdrop reinforcing bold statement" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-xl font-semibold mb-2">Stylish Sunglasses</h3>
+                    <p class="text-gray-600 mb-4">$80.00</p>
+                    <button class="add-to-cart bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-gray-100 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">About Noya Accessories</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Founded with a passion for craftsmanship and style, Noya curates accessories that blend quality, design, and affordability. Each piece is selected for its unique appeal, ensuring you find the perfect match for your personal expression.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">Get In Touch</h2>
+            <form class="max-w-md mx-auto">
+                <input type="email" placeholder="Your Email" class="w-full p-3 border mb-4 rounded">
+                <textarea placeholder="Your Message" class="w-full p-3 border mb-4 rounded"></textarea>
+                <button class="bg-blue-500 text-white px-6 py-3 rounded hover:bg-blue-600">Send Message</button>
+            </form>
+            <p class="mt-6 text-gray-600">Email: hello@noya.com | Phone: (123) 456-7890</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>© 2023 Noya Accessories. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        let cartCount = 0;
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', () => {
+                cartCount++;
+                document.getElementById('cart-count').textContent = cartCount;
+                document.getElementById('cart-count').classList.remove('hidden');
+            });
+        });
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
